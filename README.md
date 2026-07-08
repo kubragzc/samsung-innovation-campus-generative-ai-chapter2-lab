@@ -1,10 +1,10 @@
-# Samsung Innovation Campus — Generative AI / Chapter 2 Lab Ödevi
+# Samsung Innovation Campus — Generative AI / Chapter 2 Lab Ödevleri
 
-**[Lab2] Designing Specific Tasks with Structured Prompts — Practice**
+Bu depo, Chapter 2 (Prompt Engineering Basics) lab ödevlerinin çözümlerini içerir.
 
-Bu depo, Chapter 2 (Prompt Engineering Basics) lab ödevinin çözümlerini içerir. Amaç: prompt öğelerini sistematik biçimde bir araya getirerek prompt mühendisliği döngüsünü (tasarla → çalıştır → değerlendir → iyileştir) uçtan uca deneyimlemek.
+## [Lab2] Designing Specific Tasks with Structured Prompts — Practice
 
-## Alt Lab'lar
+Amaç: prompt öğelerini sistematik biçimde bir araya getirerek prompt mühendisliği döngüsünü (tasarla → çalıştır → değerlendir → iyileştir) uçtan uca deneyimlemek.
 
 | Lab | Konu | Dosya |
 |-----|------|-------|
@@ -13,6 +13,18 @@ Bu depo, Chapter 2 (Prompt Engineering Basics) lab ödevinin çözümlerini içe
 | 2-3 | Yapılandırılmış Prompt Tasarımı (Master Template) | [lab-2-3-master-template.md](lab-2-3-master-template.md) |
 | 2-4 | Model Çalıştırma ve İlk Sonuç Kontrolü | [lab-2-4-calistirma-ve-kontrol.md](lab-2-4-calistirma-ve-kontrol.md) |
 | 2-5 | Prompt'un İlk Ayarı ve Yeniden Çalıştırma | [lab-2-5-iyilestirme.md](lab-2-5-iyilestirme.md) |
+
+## [Lab4] General Prompt vs. Step-by-Step Instructions — A/B Comparison Lab
+
+Amaç: aynı çok aşamalı görevi "genel prompt" (A) ve "adım adım talimatlar" (B) ile çözerek mantıksal sıralamanın çıktı kalitesine etkisini deneyimlemek.
+
+| Lab | Konu | Dosya |
+|-----|------|-------|
+| 4-1 | Görevi ve Senaryoyu Anlama | [lab-4-1-senaryo-analizi.md](lab-4-1-senaryo-analizi.md) |
+| 4-2 | Prompt A'yı Tasarlama ve Çalıştırma (Genel) | [lab-4-2-prompt-a.md](lab-4-2-prompt-a.md) |
+| 4-3 | Prompt B'yi Tasarlama ve Çalıştırma (Adım Adım) | [lab-4-3-prompt-b.md](lab-4-3-prompt-b.md) |
+| 4-4 | Sonuçları Karşılaştırma ve Özetleme | [lab-4-4-karsilastirma.md](lab-4-4-karsilastirma.md) |
+| 4-5 | A/B Kullanım Kriterleri ve Kendi Kuralım | [lab-4-5-kullanim-kurali.md](lab-4-5-kullanim-kurali.md) |
 
 ## Kullanılan Araç
 
